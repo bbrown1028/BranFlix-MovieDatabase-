@@ -1,0 +1,224 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background-image:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1800");
+
+    background-size:cover;
+
+    background-position:center;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+}/* This pulls in a background image from Unsplash and sets it to cover the entire viewport, centering it and ensuring it scales properly. The body is also styled to use flexbox to center the login container both vertically and horizontally. */
+
+/* Dark overlay */
+
+.overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(0,0,0,.75);
+
+} /* This CSS rule creates a dark overlay effect on the login page, which helps to focus the user's attention on the login form by dimming the background. */
+
+/* Login card */
+
+.loginContainer{
+
+    position:relative;
+
+    z-index:2;
+
+    width:420px;
+
+    padding:45px;
+
+    border-radius:18px;
+
+    background:rgba(30,30,30,.80);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.1);
+
+    box-shadow:0 25px 60px rgba(0,0,0,.6);
+
+    animation:fadeIn .8s ease;
+}
+
+/* Logo */
+
+.loginContainer h2{
+
+    color:#E50914;
+
+    font-size:32px;
+
+    text-align:center;
+
+    margin-bottom:15px;
+}
+
+.loginContainer h1{
+
+    color:white;
+
+    text-align:center;
+
+    margin-bottom:10px;
+}
+
+.subtitle{
+
+    color:#bbb;
+
+    text-align:center;
+
+    margin-bottom:35px;
+}
+
+
+/* Inputs */
+
+.loginContainer input{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:20px; 
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#252525;
+
+    color:white;
+
+    font-size:16px;
+}
+
+.loginContainer input:focus{
+
+    outline:none;
+
+    border:2px solid #E50914;
+}
+
+.password-box{
+
+     display:flex;
+
+    gap:10px;
+
+    padding-bottom:20px;
+    
+}
+
+
+/* This is the Hide/Show Password button next to the password input field, allowing users to toggle the visibility of their password. */
+
+.password-box button{
+
+    width:80px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#444;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    margin-bottom:20px; 
+    
+} 
+
+.password-box button:hover{
+
+    background:#666;
+}
+
+/* Login Button */
+
+#loginButton{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#E50914;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#loginButton:hover{
+
+    transform:translateY(-3px);
+
+    background:#ff1b29;
+
+    box-shadow:0 0 25px rgba(229,9,20,.6);
+}
+
+#message{
+
+    margin-top:20px;
+
+    text-align:center;
+
+    font-weight:bold;
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+} /* This keyframes animation creates a fade-in effect for the login container, making it appear smoothly from below when the page loads. */

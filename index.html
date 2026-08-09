@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+
+<html lang="en">  
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+   <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> <!--This line includes the Font Awesome library, which provides a wide range of icons that can be used in the web application. It allows the use of various icons, such as the logout icon, to enhance the user interface. -->
+
+    <link rel="stylesheet" href="movie.css">
+
+    <script src="movie.js" defer></script>
+</head>
+    
+<body id="body">
+    
+<div id="movieModal" class="hidden"> 
+    <!--This is the modal window that displays detailed movie information -->
+
+    <div class = "modal-content"><!--This div contains the content of the modal window -->
+        
+        <span id="closeModal" class="closeModal" &>
+            &times;
+        </span>
+        <!--This span element represents the close button for the modal window. It is styled with the "closeModal" class and displays a multiplication sign (&times;) to indicate that clicking it will close the modal. -->
+        </span>
+
+        <div id="modalBody"></div>
+
+        
+    </div>
+</div>
+<header>
+
+
+<nav class="navbar">
+
+    <div class="logo">
+        🎬 BranFlix
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Trending</a></li>
+        <li><a href="#">Favorites</a></li>
+    </ul>
+
+    <button id="logoutButton">Logout 
+        <i class="fa-solid fa-right-from-bracket"></i> <!--fa -solid fa-right-from-bracket is a Font Awesome icon class that represents a logout or exit symbol. It is used here to visually indicate the logout functionality to the user. -->
+    </button>
+</nav>
+
+<section class="hero">
+
+    <h1>Unlimited Movies.</h1>
+
+    <p>
+        Search thousands of movies instantly with one click.
+    </p>
+
+    <div class="search-area">
+
+        <input
+        type="text"
+        id="searchInput"
+        placeholder="Search for your favorite movies!">
+
+        <button id="searchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Search 
+        </button>
+
+    </div>
+
+</section>
+
+<div id="loader" class="hidden">
+    Searching Movies...
+</div>
+
+<section class="moviesTitle">
+    <h2>
+      🔥 Search Results  
+    </h2>
+
+    <p>
+        Click any movie to view more details.
+    </p>
+
+</section>
+
+<div id="moviesContainer"></div>
+
+<button id="loadMoreBtn" class="hidden">
+    Load More
+</button>
+
+</header>
+
+    <main>
+     
+    </main>
+    <br>
+       
+    <footer>
+        <p>&copy; 2026 BranFlix. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
