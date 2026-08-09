@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+
+<html lang="en">  
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="movie.css">
+    <script src="movie.js" defer></script>
+</head>
+    
+<body id="body">
+    
+<div id="movieModal" class="hidden"> <!--This is the modal window that displays detailed movie information -->
+
+    <div class = "modal-content"><!--This div contains the content of the modal window -->
+        
+        <span id="closeModal" class="closeModal">x</span>
+        <!--This span element is the close button for the modal window -->
+
+        <div id="modalBody"></div>
+        <!--- This div is used to display detailed movie information within the modal window -->
+
+    </div>
+</div>
+<header>
+        <h1 id="h1">Welcome to the Movie Database</h1>
+
+    <nav> 
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="movies.html">Movies</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+        
+        <input type="text" id="searchInput" placeholder="Search for a movie..." />
+
+        <button id="searchBtn">Search</button>
+        <!--This is the search button that triggers the search -->
+
+        <div id="loader" class="hidden">Loading...</div> <!-- This is the loader element that is shown while fetching movie data from the API -->
+
+        <div id="moviesContainer"></div>
+        <!-- This div is used to display the list of movies retrieved from the API based on the search term entered by the user. -->
+
+        <button id="loadMoreBtn" class="hidden">Load More</button>
+        <!-- This is the "Load More" button that allows users to load more movies if there are additional results available from the API. It is initially hidden and will be shown when there are more movies to load. -->
+    </header>
+    <main>
+        
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Movie Database. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
