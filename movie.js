@@ -357,5 +357,5 @@ const logoutButton = document.getElementById("logoutButton"); //- This line retr
 logoutButton.addEventListener("click", () => {
     localStorage.removeItem("loggedIn"); //- When the logout button is clicked, this line removes the "loggedIn" item from localStorage, effectively logging the user out of the application.
 
-    window.location.href = "login.html"; // This redirects the user to the login page after logging out.
+    window.location.href = "index.html"; // This redirects the user to the login page after logging out.
 });
