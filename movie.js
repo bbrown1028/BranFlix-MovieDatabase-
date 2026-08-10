@@ -1,6 +1,7 @@
-//if (localStorage.getItem("loggedIn") !== "true") {
+if (localStorage.getItem("loggedIn") !== "true") {
 //    window.location.href = "login.html"; //This checks if the user is not logged in by checking the value of "loggedIn" in localStorage. If it is not set to "true", it redirects the user to the login.html page, preventing them from accessing the index.html or dashboard page without logging in.
-//}
+//
+}
 
 
 
